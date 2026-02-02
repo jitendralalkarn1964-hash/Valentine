@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Valentine 💖</title>
+    <style>
+        body {
+            background-color: #ffb6c1;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            width: 300px;
+        }
+        h2 {
+            color: red;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        #yes {
+            background-color: red;
+            color: white;
+        }
+        #no {
+            background-color: gray;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>💖 My Dear <span style="color:deeppink;">Mohtrama</span> 💖</h2>
+
+        <p>Will you be my Valentine? 🌹</p>
+
+        <button id="yes" onclick="yesClick()">YES ❤️</button>
+        <button id="no" onmouseover="moveNo()">NO 🙈</button>
+    </div>
+
+    <script>
+        let count = 0;
+        let messages = [
+
+           " Really??",
+           "Arey 🙂soch lo ek baar",
+            "Itni jaldi NO? 😏",
+            "Mohtrama please 🥺",
+            "You can't say NO to me ❤️"
+            " Mohtrama you know...How much I love you 😘",
+            " Please say yes to me 😊 🙏🏻🤌🏻",
+        ];
+
+        function moveNo() {
+            let noBtn = document.getElementById("no");
+
+            count++;
+
+            alert(messages[Math.min(count - 1, messages.length - 1)]);
+
+            let x = Math.random() * (window.innerWidth - 100);
+            let y = Math.random() * (window.innerHeight - 50);
+
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        }
+
+        function yesClick() {
+            alert("Yayyy ❤️\n\nI knew it Mohtrama 😍\n\nHappy Valentine 💖\n\n– Yours, Rishav");
+        }
+    </script>
+</body>
+</html>
